@@ -57,5 +57,30 @@ Il linguaggio di implementazione del progetto e' stato scelto JAVA, percio' la g
 * `BufferedReader stdIn = new BufferedReader(new InputStreamReader(System.in));` - Legge il testo da un flusso di caratteri, bufferizzando i caratteri in modo da fornire una lettura efficiente di caratteri, array e linee, come parametro accetta InputStreamReader() che legge i byte e li decodifica in caratteri utilizzando un set di caratteri specificato; <br>
 <br>
 
-**Descrizione piu' dettagliata** dei commandi e dei metodi:
-_da modificare_
+**Descrizione piu' dettagliata** dei commandi e dei metodi: <br>
+[clientTCP](https://github.com/Boris-Turcan-Peano-5A/client_server_TCP/tree/master/clientTCP) <br>
+[serverTCP](https://github.com/Boris-Turcan-Peano-5A/client_server_TCP/tree/master/serverTCP) <br>
+
+
+***
+
+
+## La GUI
+**La GUI e' arrivata al posto della console**
+
+### La GUI del [Server](https://github.com/Boris-Turcan-Peano-5A/client_server_TCP/blob/master/chatTCP_GUI/Server.java) <br>
+* **Button START** - avvia il server
+* **TextArea** - puo' essere utilizzare per visualizzare eventuali collegamenti/scollegamenti con i client <br>
+
+### La GUI del [Client](https://github.com/Boris-Turcan-Peano-5A/client_server_TCP/blob/master/chatTCP_GUI/Client.java)<br>
+* **Button SEND** - per spedire i messaggi inseriti nel **text field**
+* **Text Area** - per visualizzare i messaggi dei vari client
+* **Text Field IP** - IP del server
+<br>
+
+![image1](https://github.com/Boris-Turcan-Peano-5A/client_server_TCP/blob/master/chatTCP_GUI/image1.png)
+
+<br>
+
+![image2](https://github.com/Boris-Turcan-Peano-5A/client_server_TCP/blob/master/chatTCP_GUI/image2.png)
+
